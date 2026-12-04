@@ -1,0 +1,323 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StyleMate AI | Your Personal Fashion Studio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="navbar">
+    <a href="#home" class="logo">StyleMate<span>AI.</span></a>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#features">Studio</a>
+        <a href="#assistant">AI Assistant</a>
+        <a href="#closet">My Closet</a>
+    </nav>
+
+    <a href="#features" class="nav-button">Explore Studio ↗</a>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <p class="eyebrow">YOUR PERSONAL DIGITAL FASHION STUDIO</p>
+        <h1>Discover the art of <span>your style.</span></h1>
+        <p class="hero-description">
+            Your wardrobe, your personality, your rules.
+            Create beautiful outfit combinations and discover
+            a style that feels completely yours.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#features" class="primary-button">Explore My Studio →</a>
+            <a href="#assistant" class="secondary-button">Meet Your AI Stylist</a>
+        </div>
+
+        <div class="hero-note">
+            ✦ Style smarter. Dress better. Feel confident.
+        </div>
+    </div>
+
+    <div class="hero-visual">
+        <div class="fashion-card">
+            <div class="fashion-art">✦</div>
+            <p>YOUR STYLE JOURNEY</p>
+            <h3>Designed around you.</h3>
+            <span>Fashion meets technology</span>
+        </div>
+        <div class="floating-note">♡ Your Style, Your Story</div>
+    </div>
+</section>
+
+<section class="intro-section" id="features">
+    <p class="eyebrow">EXPLORE YOUR FASHION WORLD</p>
+    <h2>Everything your style needs.</h2>
+    <p class="section-description">
+        One beautiful space to organise, explore and reinvent your wardrobe.
+    </p>
+
+    <div class="feature-grid">
+
+        <a href="#assistant" class="feature-card">
+            <div class="feature-icon">✧</div>
+            <h3>AI Style Concierge</h3>
+            <p>Chat with your personal fashion assistant and discover outfit ideas.</p>
+            <span>Explore Assistant →</span>
+        </a>
+
+        <a href="#outfit" class="feature-card">
+            <div class="feature-icon">♧</div>
+            <h3>The Outfit Lab</h3>
+            <p>Create personalised outfit combinations for your everyday style.</p>
+            <span>Create Your Look →</span>
+        </a>
+
+        <a href="#closet" class="feature-card">
+            <div class="feature-icon">▧</div>
+            <h3>My Digital Closet</h3>
+            <p>Organise your clothing collection in one smart digital wardrobe.</p>
+            <span>Open My Closet →</span>
+        </a>
+
+        <a href="#colour" class="feature-card">
+            <div class="feature-icon">◉</div>
+            <h3>Colour Story</h3>
+            <p>Explore beautiful colour combinations for your outfits.</p>
+            <span>Find My Colours →</span>
+        </a>
+
+        <a href="#lookbook" class="feature-card">
+            <div class="feature-icon">♡</div>
+            <h3>My Lookbook</h3>
+            <p>Save your favourite outfit combinations and revisit them anytime.</p>
+            <span>View Lookbook →</span>
+        </a>
+
+        <a href="#occasion" class="feature-card">
+            <div class="feature-icon">✿</div>
+            <h3>Occasion Studio</h3>
+            <p>Find outfit inspiration for college, parties, work and special days.</p>
+            <span>Explore Occasions →</span>
+        </a>
+
+    </div>
+</section>
+
+<section class="workspace" id="assistant">
+    <div class="section-heading">
+        <p class="eyebrow">YOUR PERSONAL STYLIST</p>
+        <h2>AI Style Concierge</h2>
+        <p>Ask questions and explore your personal fashion ideas.</p>
+    </div>
+
+    <div class="assistant-box">
+        <div class="assistant-header">
+            <div class="assistant-avatar">✧</div>
+            <div>
+                <h3>StyleMate Assistant</h3>
+                <span>Here to inspire your style</span>
+            </div>
+            <span class="online-status">● Online</span>
+        </div>
+
+        <div class="chat-messages" id="chat-messages">
+            <div class="bot-message">
+                Hello, fashion lover! ♡ I'm your StyleMate assistant.
+                Ask me for outfit ideas, colour combinations or styling tips!
+            </div>
+        </div>
+
+        <div class="chat-input-area">
+            <input id="chat-input" type="text"
+                   placeholder="Ask your fashion question...">
+            <button id="send-chat">Send ↗</button>
+        </div>
+    </div>
+</section>
+
+<section class="workspace" id="outfit">
+    <div class="section-heading">
+        <p class="eyebrow">CREATE SOMETHING BEAUTIFUL</p>
+        <h2>The Outfit Lab</h2>
+        <p>Mix your favourite pieces and create your next look.</p>
+    </div>
+
+    <div class="tool-card">
+        <div class="form-grid">
+            <div>
+                <label for="top">Choose your top</label>
+                <select id="top">
+                    <option value="">Select a top</option>
+                    <option>White Shirt</option>
+                    <option>Black Top</option>
+                    <option>Pink Blouse</option>
+                    <option>Crop Top</option>
+                    <option>Kurti</option>
+                    <option>T-Shirt</option>
+                </select>
+            </div>
+
+            <div>
+                <label for="bottom">Choose your bottom</label>
+                <select id="bottom">
+                    <option value="">Select a bottom</option>
+                    <option>Blue Jeans</option>
+                    <option>Black Trousers</option>
+                    <option>White Skirt</option>
+                    <option>Palazzo</option>
+                    <option>Long Skirt</option>
+                    <option>Shorts</option>
+                </select>
+            </div>
+
+            <div>
+                <label for="occasion">Choose occasion</label>
+                <select id="occasion">
+                    <option>College</option>
+                    <option>Casual Outing</option>
+                    <option>Office</option>
+                    <option>Party</option>
+                    <option>Traditional Event</option>
+                    <option>Date Night</option>
+                </select>
+            </div>
+        </div>
+
+        <button class="primary-button" id="create-outfit">
+            Create My Look ✨
+        </button>
+
+        <div id="outfit-result" class="result-area">
+            Your personalised outfit will appear here.
+        </div>
+
+        <button class="secondary-button" id="save-outfit">
+            ♡ Save to My Lookbook
+        </button>
+    </div>
+</section>
+
+<section class="workspace" id="closet">
+    <div class="section-heading">
+        <p class="eyebrow">YOUR PERSONAL WARDROBE</p>
+        <h2>My Digital Closet</h2>
+        <p>Keep your favourite clothing pieces organised.</p>
+    </div>
+
+    <div class="tool-card">
+        <div class="form-grid">
+            <div>
+                <label for="category">Category</label>
+                <select id="category">
+                    <option>Top</option>
+                    <option>Bottom</option>
+                    <option>Accessory</option>
+                    <option>Footwear</option>
+                    <option>Dress</option>
+                </select>
+            </div>
+
+            <div>
+                <label for="item-name">Clothing item</label>
+                <input id="item-name" type="text"
+                       placeholder="Example: White Shirt">
+            </div>
+
+            <div>
+                <label for="item-colour">Colour</label>
+                <input id="item-colour" type="text"
+                       placeholder="Example: White">
+            </div>
+        </div>
+
+        <button class="primary-button" id="add-item">+ Add to Closet</button>
+        <div id="closet-list" class="closet-list"></div>
+    </div>
+</section>
+
+<section class="workspace" id="colour">
+    <div class="section-heading">
+        <p class="eyebrow">DISCOVER YOUR PALETTE</p>
+        <h2>Colour Story</h2>
+        <p>Choose a colour and explore combinations that complement it.</p>
+    </div>
+
+    <div class="tool-card">
+        <label for="main-colour">Choose your favourite colour</label>
+        <select id="main-colour">
+            <option>Pink</option>
+            <option>Black</option>
+            <option>White</option>
+            <option>Blue</option>
+            <option>Lavender</option>
+            <option>Green</option>
+            <option>Beige</option>
+            <option>Red</option>
+        </select>
+
+        <button class="primary-button" id="match-colour">
+            Find Colour Matches
+        </button>
+
+        <div id="colour-result" class="result-area"></div>
+    </div>
+</section>
+
+<section class="workspace" id="lookbook">
+    <div class="section-heading">
+        <p class="eyebrow">YOUR PERSONAL COLLECTION</p>
+        <h2>My Lookbook ♡</h2>
+        <p>Your favourite outfit ideas, all in one place.</p>
+    </div>
+
+    <div class="tool-card">
+        <div id="lookbook-list" class="lookbook-list">
+            Your saved looks will appear here.
+        </div>
+    </div>
+</section>
+
+<section class="workspace" id="occasion">
+    <div class="section-heading">
+        <p class="eyebrow">DRESS FOR THE MOMENT</p>
+        <h2>Occasion Studio</h2>
+        <p>Find inspiration for every special moment.</p>
+    </div>
+
+    <div class="tool-card">
+        <label for="occasion-choice">Where are you going?</label>
+        <select id="occasion-choice">
+            <option>College</option>
+            <option>Office</option>
+            <option>Birthday Party</option>
+            <option>Wedding</option>
+            <option>Casual Outing</option>
+            <option>Festive Celebration</option>
+        </select>
+
+        <button class="primary-button" id="suggest-occasion">
+            Suggest My Outfit ✨
+        </button>
+
+        <div id="occasion-result" class="result-area"></div>
+    </div>
+</section>
+
+</main>
+
+<footer>
+    <a href="#home" class="logo">StyleMate<span>AI.</span></a>
+    <p>Your style. Your choice. Your personal fashion assistant.</p>
+    <p class="footer-small">Designed with ♡ for fashion lovers.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
